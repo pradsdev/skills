@@ -73,3 +73,7 @@ A description of the things that are out of scope for this spec.
 Any further notes about the feature.
 
 </spec-template>
+
+## Attribution
+
+Contains material adapted from Matt Pocock’s MIT-licensed skills. Preserve the bundled [third-party notices](THIRD_PARTY_NOTICES.md) and [license notices](LICENSE) when redistributing this package.

@@ -15,3 +15,7 @@ Ask the questions one at a time, waiting for feedback on each question before co
 If a *fact* can be found by exploring the environment (filesystem, tools, etc.), look it up rather than asking me. The *decisions*, though, are mine — put each one to me and wait for my answer.
 
 Do not act on it until I confirm we have reached a shared understanding.
+
+## Attribution
+
+Contains material adapted from Matt Pocock’s MIT-licensed skills. Preserve the bundled [third-party notices](THIRD_PARTY_NOTICES.md) and [license notices](LICENSE) when redistributing this package.

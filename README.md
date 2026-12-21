@@ -1,5 +1,10 @@
 # skills
 
+## Attribution
+
+This collection contains adaptations of Matt Pocock’s MIT-licensed skills. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for source mappings and preserved notices. Each adapted skill bundles its own license and attribution files for individual installation.
+
+
 A personal collection of [Claude Code](https://claude.com/claude-code) skills for an idea-to-shipped-code engineering workflow: sharpening a rough idea into a spec, breaking it into tickets, implementing, reviewing, and keeping the codebase's domain language and architecture honest along the way.
 
 ## Getting started

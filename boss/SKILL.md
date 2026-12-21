@@ -64,3 +64,7 @@ Off the main flow entirely.
 ## Precondition
 
 **`/setup-repo-skills`** — run before your first engineering flow to configure the issue tracker, triage labels, and doc layout the other skills assume. Custom issue trackers also work.
+
+## Attribution
+
+Contains material adapted from Matt Pocock’s MIT-licensed skills. Preserve the bundled [third-party notices](THIRD_PARTY_NOTICES.md) and [license notices](LICENSE) when redistributing this package.

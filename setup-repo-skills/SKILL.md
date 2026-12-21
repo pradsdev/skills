@@ -104,3 +104,7 @@ Then write the docs files using the seed templates in this skill folder as a sta
 ### 5. Done
 
 Tell the user the setup is complete and which engineering skills will now read from these files. Mention they can edit `docs/agents/*.md` directly later — re-running this skill is only necessary if they want to switch issue trackers or restart from scratch.
+
+## Attribution
+
+Contains material adapted from Matt Pocock’s MIT-licensed skills. Preserve the bundled [third-party notices](THIRD_PARTY_NOTICES.md) and [license notices](LICENSE) when redistributing this package.
