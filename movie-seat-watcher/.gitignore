@@ -1,0 +1,16 @@
+# Private configuration, account state, and credentials
+.env
+.env.*
+!.env.example
+state/
+logs/
+credentials/
+*.pem
+*.key
+*.db
+*.sqlite*
+# Local tooling
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store

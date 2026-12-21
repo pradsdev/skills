@@ -1,19 +1,37 @@
 # skills
 
+## Seat Scout (India)
+
+You pick the movie. Seat Scout helps you find your seats. A Hermes skill for movie showtimes and exact-seat checks through District MCP, for supported cinemas in India. Read the [Seat Scout guide](movie-seat-watcher/README.md) for connection requirements, examples, and optional finite monitoring.
+
+```bash
+hermes skills install pradsdev/skills/movie-seat-watcher
+```
+
+Or install only this skill with the open Skills CLI:
+
+```bash
+npx skills add pradsdev/skills --skill movie-seat-watcher --agent hermes-agent
+```
+
+Installing Seat Scout does not install the engineering workflow or configure District. Each recipient needs their own supported connection.
+
 ## Attribution
 
 This collection contains adaptations of Matt Pocock’s MIT-licensed skills. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for source mappings and preserved notices. Each adapted skill bundles its own license and attribution files for individual installation.
 
 
+## Engineering skills
+
 A personal collection of [Claude Code](https://claude.com/claude-code) skills for an idea-to-shipped-code engineering workflow: sharpening a rough idea into a spec, breaking it into tickets, implementing, reviewing, and keeping the codebase's domain language and architecture honest along the way.
 
 ## Getting started
 
-Run `/setup-repo-skills` once in a new repo before using any of the others — it configures the GitHub issue tracker, triage label vocabulary, and domain-doc layout the rest of these skills assume.
+For the engineering workflow only, run `/setup-repo-skills` once in a new repo before using the other engineering skills — it configures the GitHub issue tracker, triage label vocabulary, and domain-doc layout the rest of these skills assume.
 
 Not sure which skill fits your situation? Run `/boss` — it's a router over everything below.
 
-## Skills
+## Engineering skill list
 
 | Skill | What it does |
 | --- | --- |
